@@ -1,2 +1,2 @@
 # calculator
-A digital calculator
+A digital calculator.
